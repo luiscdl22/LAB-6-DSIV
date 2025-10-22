@@ -3,11 +3,9 @@ using System.Collections.Generic;
 using Libreria.AD;
 using Libreria.LN.Entidades;
 
-// Se asume que tu proyecto de la Lógica de Negocio (Libreria.LN) no está dentro de LAB6,
-// por eso se eliminó la referencia "using LAB6;".
-// Si el namespace de tu proyecto de lógica de negocio es LAB6, cambia 'Libreria.LN' por 'LAB6'.
+
 namespace Libreria.LN
-{
+{                               //LOGICA DEL NEGOCIO
     public class LibrosLN
     {
         private LibrosAD _datos;
@@ -62,5 +60,18 @@ namespace Libreria.LN
         {
             _datos.EliminarLibro(idLibro);
         }
+
+
+        public void ActualizarCantidad(int id, int nuevaCantidad)
+        {
+            // Validación en la capa de lógica
+            if (nuevaCantidad < 0)
+                throw new ArgumentException("La cantidad no puede ser negativa.");
+
+            // Llamar a la capa de datos
+            _datos.ActualizarCantidad(id, nuevaCantidad);
+        }
+
+
     }
 }

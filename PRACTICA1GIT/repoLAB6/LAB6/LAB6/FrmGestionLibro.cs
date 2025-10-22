@@ -2,6 +2,7 @@
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
+using System.Diagnostics.Eventing.Reader;
 using System.Drawing;
 using System.Linq;
 using System.Text;
@@ -23,8 +24,19 @@ namespace LAB6
         this.Text = "Agregar Nuevo Libro"; // Título del formulario
         _logica = new LibrosLN();
 
+        btnGuardar.Enabled = false;
+
         CargarGeneros();
-    }
+
+            // Suscribe eventos para validar en tiempo real
+            txtTitulo.TextChanged += (s, e) => validarBoton();
+            txtAutor.TextChanged += (s, e) => validarBoton();
+            cmbGenero.SelectedIndexChanged += (s, e) => validarBoton();
+            numCantidad.ValueChanged += (s, e) => validarBoton();
+            // Llama inicialmente para establecer el estado
+            validarBoton();
+
+        }
         private void CargarGeneros()
         {
             cmbGenero.Items.AddRange(new string[] {
@@ -43,10 +55,7 @@ namespace LAB6
 
 
 
-        private void FrmGestionLibro_Load(object sender, EventArgs e)
-        {
-
-        }
+       
 
         private void btnGuardar_Click(object sender, EventArgs e)
         {
@@ -61,6 +70,8 @@ namespace LAB6
                 MessageBox.Show("Debe seleccionar un Género Literario.", "Validación", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
             }
+
+            
 
             try
             {
@@ -93,7 +104,27 @@ namespace LAB6
                 MessageBox.Show($"Error al guardar el libro: {ex.Message}", "Error del Sistema", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
+
+        private void validarBoton()
+        {
+            // Verifica si todos los campos requeridos estan llenos y válidos
+            bool tituloValido = !string.IsNullOrWhiteSpace(txtTitulo.Text);
+            bool autorValido = !string.IsNullOrWhiteSpace(txtAutor.Text);
+            bool generoValido = cmbGenero.SelectedItem != null;
+            bool cantidadValida = numCantidad.Value > 0;  
+            // Habilita el botón solo si todo es válido
+            btnGuardar.Enabled = tituloValido && autorValido && generoValido && cantidadValida;
+        }
+
+        private void txtAutor_TextChanged(object sender, EventArgs e)
+        {
+            txtAutor.Text = System.Text.RegularExpressions.Regex.Replace(txtAutor.Text, @"[^a-zA-Z\s]", "");
+
+        }
     }
 }
-    
+
+
+       
+
 

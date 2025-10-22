@@ -1,10 +1,34 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Carlos\\source\\repos\\LAB6\\",
+  "WorkspaceRootPath": "D:\\C#\\Laboratorio 6\\LAB-6-DSIV\\PRACTICA1GIT\\repoLAB6\\LAB6\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{E8CD2FCD-B1D8-4D1F-93DE-2E129F95F4FB}|LAB6\\LAB6.csproj|c:\\users\\carlos\\source\\repos\\lab6\\lab6\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{E8CD2FCD-B1D8-4D1F-93DE-2E129F95F4FB}|LAB6\\LAB6.csproj|solutionrelative:lab6\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{E8CD2FCD-B1D8-4D1F-93DE-2E129F95F4FB}|LAB6\\LAB6.csproj|d:\\c#\\laboratorio 6\\lab-6-dsiv\\practica1git\\repolab6\\lab6\\lab6\\frminventarioprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E8CD2FCD-B1D8-4D1F-93DE-2E129F95F4FB}|LAB6\\LAB6.csproj|solutionrelative:lab6\\frminventarioprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8CD2FCD-B1D8-4D1F-93DE-2E129F95F4FB}|LAB6\\LAB6.csproj|D:\\C#\\Laboratorio 6\\LAB-6-DSIV\\PRACTICA1GIT\\repoLAB6\\LAB6\\lab6\\frminventarioprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8CD2FCD-B1D8-4D1F-93DE-2E129F95F4FB}|LAB6\\LAB6.csproj|solutionrelative:lab6\\frminventarioprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8CD2FCD-B1D8-4D1F-93DE-2E129F95F4FB}|LAB6\\LAB6.csproj|d:\\c#\\laboratorio 6\\lab-6-dsiv\\practica1git\\repolab6\\lab6\\lab6\\frmgestionlibro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8CD2FCD-B1D8-4D1F-93DE-2E129F95F4FB}|LAB6\\LAB6.csproj|solutionrelative:lab6\\frmgestionlibro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8CD2FCD-B1D8-4D1F-93DE-2E129F95F4FB}|LAB6\\LAB6.csproj|D:\\C#\\Laboratorio 6\\LAB-6-DSIV\\PRACTICA1GIT\\repoLAB6\\LAB6\\lab6\\frmgestionlibro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E8CD2FCD-B1D8-4D1F-93DE-2E129F95F4FB}|LAB6\\LAB6.csproj|solutionrelative:lab6\\frmgestionlibro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8CD2FCD-B1D8-4D1F-93DE-2E129F95F4FB}|LAB6\\LAB6.csproj|D:\\C#\\Laboratorio 6\\LAB-6-DSIV\\PRACTICA1GIT\\repoLAB6\\LAB6\\lab6\\class3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8CD2FCD-B1D8-4D1F-93DE-2E129F95F4FB}|LAB6\\LAB6.csproj|solutionrelative:lab6\\class3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8CD2FCD-B1D8-4D1F-93DE-2E129F95F4FB}|LAB6\\LAB6.csproj|D:\\C#\\Laboratorio 6\\LAB-6-DSIV\\PRACTICA1GIT\\repoLAB6\\LAB6\\lab6\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8CD2FCD-B1D8-4D1F-93DE-2E129F95F4FB}|LAB6\\LAB6.csproj|solutionrelative:lab6\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8CD2FCD-B1D8-4D1F-93DE-2E129F95F4FB}|LAB6\\LAB6.csproj|D:\\C#\\Laboratorio 6\\LAB-6-DSIV\\PRACTICA1GIT\\repoLAB6\\LAB6\\lab6\\class2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8CD2FCD-B1D8-4D1F-93DE-2E129F95F4FB}|LAB6\\LAB6.csproj|solutionrelative:lab6\\class2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,23 +38,96 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 3,
           "Children": [
             {
-              "$type": "Bookmark",
-              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FrmGestionLibro.cs",
+              "DocumentMoniker": "D:\\C#\\Laboratorio 6\\LAB-6-DSIV\\PRACTICA1GIT\\repoLAB6\\LAB6\\LAB6\\FrmGestionLibro.cs",
+              "RelativeDocumentMoniker": "LAB6\\FrmGestionLibro.cs",
+              "ToolTip": "D:\\C#\\Laboratorio 6\\LAB-6-DSIV\\PRACTICA1GIT\\repoLAB6\\LAB6\\LAB6\\FrmGestionLibro.cs",
+              "RelativeToolTip": "LAB6\\FrmGestionLibro.cs",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAgwH0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T15:18:31.256Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FrmInventarioPrincipal.cs",
+              "DocumentMoniker": "D:\\C#\\Laboratorio 6\\LAB-6-DSIV\\PRACTICA1GIT\\repoLAB6\\LAB6\\LAB6\\FrmInventarioPrincipal.cs",
+              "RelativeDocumentMoniker": "LAB6\\FrmInventarioPrincipal.cs",
+              "ToolTip": "D:\\C#\\Laboratorio 6\\LAB-6-DSIV\\PRACTICA1GIT\\repoLAB6\\LAB6\\LAB6\\FrmInventarioPrincipal.cs",
+              "RelativeToolTip": "LAB6\\FrmInventarioPrincipal.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAkwF4AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T01:24:57.381Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FrmGestionLibro.cs [Design]",
+              "DocumentMoniker": "D:\\C#\\Laboratorio 6\\LAB-6-DSIV\\PRACTICA1GIT\\repoLAB6\\LAB6\\LAB6\\FrmGestionLibro.cs",
+              "RelativeDocumentMoniker": "LAB6\\FrmGestionLibro.cs",
+              "ToolTip": "D:\\C#\\Laboratorio 6\\LAB-6-DSIV\\PRACTICA1GIT\\repoLAB6\\LAB6\\LAB6\\FrmGestionLibro.cs [Design]",
+              "RelativeToolTip": "LAB6\\FrmGestionLibro.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T01:27:00.977Z",
+              "EditorCaption": " [Design]"
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Form1.cs [Dise\u00F1o]",
-              "DocumentMoniker": "C:\\Users\\Carlos\\source\\repos\\LAB6\\LAB6\\Form1.cs",
-              "RelativeDocumentMoniker": "LAB6\\Form1.cs",
-              "ToolTip": "C:\\Users\\Carlos\\source\\repos\\LAB6\\LAB6\\Form1.cs [Dise\u00F1o]",
-              "RelativeToolTip": "LAB6\\Form1.cs [Dise\u00F1o]",
+              "Title": "FrmInventarioPrincipal.cs [Design]",
+              "DocumentMoniker": "D:\\C#\\Laboratorio 6\\LAB-6-DSIV\\PRACTICA1GIT\\repoLAB6\\LAB6\\LAB6\\FrmInventarioPrincipal.cs",
+              "RelativeDocumentMoniker": "LAB6\\FrmInventarioPrincipal.cs",
+              "ToolTip": "D:\\C#\\Laboratorio 6\\LAB-6-DSIV\\PRACTICA1GIT\\repoLAB6\\LAB6\\LAB6\\FrmInventarioPrincipal.cs [Design]",
+              "RelativeToolTip": "LAB6\\FrmInventarioPrincipal.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-21T00:48:41.449Z",
-              "EditorCaption": " [Dise\u00F1o]"
+              "WhenOpened": "2025-10-22T01:24:32.348Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Class3.cs",
+              "DocumentMoniker": "D:\\C#\\Laboratorio 6\\LAB-6-DSIV\\PRACTICA1GIT\\repoLAB6\\LAB6\\LAB6\\Class3.cs",
+              "RelativeDocumentMoniker": "LAB6\\Class3.cs",
+              "ToolTip": "D:\\C#\\Laboratorio 6\\LAB-6-DSIV\\PRACTICA1GIT\\repoLAB6\\LAB6\\LAB6\\Class3.cs",
+              "RelativeToolTip": "LAB6\\Class3.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAcAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T01:24:12.331Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Class2.cs",
+              "DocumentMoniker": "D:\\C#\\Laboratorio 6\\LAB-6-DSIV\\PRACTICA1GIT\\repoLAB6\\LAB6\\LAB6\\Class2.cs",
+              "RelativeDocumentMoniker": "LAB6\\Class2.cs",
+              "ToolTip": "D:\\C#\\Laboratorio 6\\LAB-6-DSIV\\PRACTICA1GIT\\repoLAB6\\LAB6\\LAB6\\Class2.cs",
+              "RelativeToolTip": "LAB6\\Class2.cs",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAYwKwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T00:50:14.684Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\C#\\Laboratorio 6\\LAB-6-DSIV\\PRACTICA1GIT\\repoLAB6\\LAB6\\LAB6\\Class1.cs",
+              "RelativeDocumentMoniker": "LAB6\\Class1.cs",
+              "ToolTip": "D:\\C#\\Laboratorio 6\\LAB-6-DSIV\\PRACTICA1GIT\\repoLAB6\\LAB6\\LAB6\\Class1.cs",
+              "RelativeToolTip": "LAB6\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T01:24:00.909Z",
+              "EditorCaption": ""
             }
           ]
         }
